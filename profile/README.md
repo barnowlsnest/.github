@@ -34,6 +34,7 @@ database for state, events and coordination.
 | [pgqs-harness](https://github.com/barnowlsnest/pgqs-harness) | Shared foundation: pools, `LISTEN/NOTIFY`, migrations, generic DAO |
 | [pgqs-tenants](https://github.com/barnowlsnest/pgqs-tenants) | Multi-tenancy with one schema per tenant and lifecycle events |
 | [pgqs-leaderelection](https://github.com/barnowlsnest/pgqs-leaderelection) | Leader election backed by PostgreSQL |
+| [pgqs-taskqueue](https://github.com/barnowlsnest/pgqs-taskqueue) | Durable task queue backed by PostgreSQL |
 
 ## 🤖 AI-assisted engineering
 
