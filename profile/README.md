@@ -22,7 +22,6 @@ monotonic IDs and live tailing.
 | [stratus](https://github.com/barnowlsnest/stratus) | gRPC server and CLI for the stream |
 | [stratus-ui](https://github.com/barnowlsnest/stratus-ui) | Web console for Stratus servers |
 | [ts-stratus](https://github.com/barnowlsnest/ts-stratus) | TypeScript client |
-| [go-wallib](https://github.com/barnowlsnest/go-wallib) | The write-ahead log underneath |
 
 ### 🐘 PGQS: backends built on PostgreSQL
 
